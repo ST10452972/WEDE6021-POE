@@ -1,0 +1,5 @@
+Lerato	Mokoena	leratoM	lerato.mokoena@pastimes.co.za	25d55ad283aa400af464c76d713c07ad	0821112345	12 Rose Street, Cape Town	1
+John	Doe	johnD	j.doe@abc.co.za	25d55ad283aa400af464c76d713c07ad	0832223456	45 Main Road, Johannesburg	1
+Mia	Naidoo	miaN	mia.naidoo@pastimes.co.za	25d55ad283aa400af464c76d713c07ad	0843334567	9 Green Avenue, Durban	0
+Aiden	Smith	aidenS	aiden.smith@pastimes.co.za	25d55ad283aa400af464c76d713c07ad	0854445678	22 Market Lane, Pretoria	1
+Zara	Peters	zaraP	zara.peters@pastimes.co.za	25d55ad283aa400af464c76d713c07ad	0865556789	3 Ocean View, Gqeberha	0

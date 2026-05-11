@@ -1,0 +1,340 @@
+/*
+ * WEDE6021 Part 2 Prototype - Pastimes
+ * Students: Jared Williams (ST10452972) and Aashiq Petersen (ST10435507)
+ */
+
+:root {
+    --ink: #20231f;
+    --muted: #66706a;
+    --line: #d9ddd5;
+    --paper: #f7f6f1;
+    --panel: #ffffff;
+    --accent: #2f6f5e;
+    --accent-dark: #214d42;
+    --gold: #b88b3d;
+    --danger: #a33b3b;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.55;
+}
+
+a {
+    color: var(--accent-dark);
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 18px clamp(18px, 4vw, 56px);
+    background: var(--panel);
+    border-bottom: 1px solid var(--line);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.brand {
+    color: var(--accent-dark);
+    font-size: 1.55rem;
+    font-weight: 800;
+    letter-spacing: 0;
+    text-decoration: none;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--ink);
+    font-weight: 700;
+    padding: 8px 10px;
+    border-radius: 6px;
+}
+
+.main-nav a:hover {
+    background: #edf2ed;
+}
+
+.page-shell {
+    width: min(1180px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 38px 0 56px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.8fr);
+    gap: 28px;
+    align-items: stretch;
+    margin-bottom: 34px;
+}
+
+.hero h1,
+.form-layout h1,
+section > h1 {
+    font-size: clamp(2rem, 5vw, 4.4rem);
+    line-height: 1.03;
+    margin: 0 0 16px;
+    max-width: 820px;
+}
+
+.hero p,
+.form-layout p,
+section > p {
+    color: var(--muted);
+    max-width: 760px;
+}
+
+.hero-panel,
+.form-card,
+.admin-panel,
+.cart-result {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 14px 30px rgba(34, 38, 33, 0.08);
+}
+
+.hero-panel h2,
+.admin-panel h2 {
+    margin-top: 0;
+}
+
+.hero-panel li {
+    margin-bottom: 10px;
+}
+
+.eyebrow {
+    color: var(--gold) !important;
+    font-weight: 800;
+    text-transform: uppercase;
+    font-size: 0.78rem;
+}
+
+.button-row {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+
+.button {
+    border: 0;
+    border-radius: 6px;
+    padding: 10px 16px;
+    text-decoration: none;
+    font-weight: 800;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+}
+
+.button.primary {
+    background: var(--accent);
+    color: #fff;
+}
+
+.button.secondary,
+.button.small {
+    background: #e6ece7;
+    color: var(--accent-dark);
+}
+
+.button.danger {
+    background: var(--danger);
+    color: #fff;
+}
+
+.button.small {
+    min-height: 34px;
+    padding: 7px 10px;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.content-grid article {
+    background: var(--panel);
+    border-left: 4px solid var(--accent);
+    padding: 18px;
+}
+
+.form-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(320px, 0.7fr);
+    gap: 32px;
+    align-items: start;
+}
+
+.form-card {
+    display: grid;
+    gap: 14px;
+}
+
+label {
+    display: grid;
+    gap: 6px;
+    font-weight: 700;
+}
+
+input,
+textarea {
+    width: 100%;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 10px 12px;
+    font: inherit;
+    background: #fff;
+}
+
+textarea {
+    min-height: 96px;
+    resize: vertical;
+}
+
+.notice {
+    background: #eaf3ed;
+    border-left: 4px solid var(--accent);
+    padding: 12px 14px;
+    color: var(--ink) !important;
+    font-weight: 700;
+}
+
+.notice.error {
+    background: #f7e8e8;
+    border-left-color: var(--danger);
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 22px;
+    background: var(--panel);
+    border: 1px solid var(--line);
+}
+
+.data-table th,
+.data-table td {
+    border-bottom: 1px solid var(--line);
+    padding: 12px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.data-table th {
+    background: var(--accent-dark);
+    color: #fff;
+}
+
+.product-thumb {
+    width: 88px;
+    height: 88px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid var(--line);
+}
+
+.cart-image-button {
+    width: 58px;
+    height: 58px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.cart-image-button img {
+    width: 58px;
+    height: 58px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid var(--accent);
+}
+
+.price-callout {
+    color: var(--accent-dark);
+    font-size: 1.6rem;
+    font-weight: 900;
+}
+
+.admin-panel {
+    margin: 24px 0;
+}
+
+.admin-form {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(150px, 1fr));
+    gap: 12px;
+    align-items: center;
+}
+
+.inline-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.inline-check input {
+    width: auto;
+}
+
+.admin-table input {
+    min-width: 120px;
+}
+
+.action-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.site-footer {
+    border-top: 1px solid var(--line);
+    padding: 22px clamp(18px, 4vw, 56px);
+    color: var(--muted);
+    background: var(--panel);
+}
+
+@media (max-width: 850px) {
+    .site-header,
+    .hero,
+    .form-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .site-header {
+        display: grid;
+    }
+
+    .content-grid,
+    .admin-form {
+        grid-template-columns: 1fr;
+    }
+
+    .data-table {
+        display: block;
+        overflow-x: auto;
+    }
+}

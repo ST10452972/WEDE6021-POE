@@ -1,0 +1,5 @@
+Admin User	admin@pastimes.co.za	25d55ad283aa400af464c76d713c07ad
+Jared Williams	jared.admin@pastimes.co.za	25d55ad283aa400af464c76d713c07ad
+Aashiq Petersen	aashiq.admin@pastimes.co.za	25d55ad283aa400af464c76d713c07ad
+Store Manager	manager@pastimes.co.za	25d55ad283aa400af464c76d713c07ad
+Support Admin	support@pastimes.co.za	25d55ad283aa400af464c76d713c07ad

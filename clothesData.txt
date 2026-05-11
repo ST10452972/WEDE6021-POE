@@ -1,0 +1,5 @@
+Nike Windbreaker	Nike	Jackets	Excellent	Black and green lightweight branded jacket.	650.00	nike-windbreaker.jpg	1	1
+Adidas Hoodie	Adidas	Hoodies	Good	Grey logo hoodie with minimal wear.	480.00	adidas-hoodie.jpg	2	1
+Levis Denim Jacket	Levis	Jackets	Very Good	Classic blue denim jacket.	720.00	levis-denim-jacket.jpg	4	1
+Puma Tracksuit Top	Puma	Sportswear	Good	Red and white zip-up tracksuit top.	390.00	puma-tracksuit-top.jpg	1	1
+Zara Floral Dress	Zara	Dresses	Excellent	Summer floral dress in excellent condition.	560.00	zara-floral-dress.jpg	2	1
